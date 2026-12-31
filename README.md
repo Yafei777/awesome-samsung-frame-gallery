@@ -1,4 +1,4 @@
-# Samsung Frame Museum Gallery · 三星画壁 4K 博物馆名画生成器
+# Awesome Samsung Frame Gallery · 三星画壁 4K 博物馆名画生成器
 
 把一座横跨 **4300 年人类文明史** 的私人美术馆搬进客厅。
 
