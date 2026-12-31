@@ -43,8 +43,8 @@
 需要 Python 3.9+ 和 `curl`：
 
 ```bash
-git clone https://github.com/Yafei777/samsung-frame-museum-gallery.git
-cd samsung-frame-museum-gallery
+git clone https://github.com/Yafei777/awesome-samsung-frame-gallery.git
+cd awesome-samsung-frame-gallery
 pip install -r requirements.txt
 ```
 
